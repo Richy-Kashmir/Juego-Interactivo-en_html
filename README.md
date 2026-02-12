@@ -5,4 +5,7 @@ Eres Park Yong-sik, un oficinista norcoreano que NO quiere ir a la guerra contra
 Elige tu ruta: héroe, enfermo o desertor.
 Con el Bolero de Ravel y humor crudo.
 ### Juega online aquí:
+
 https://richy-kashmir.itch.io/primer-oriental-desertor
+
+https://richy-kashmir.itch.io/primer-oriental-desertor?secret=srSOwYG4VVa6YVrRodSPHylHli0
